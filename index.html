@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Up Beauty Parlour</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Glow Up Beauty Parlour</h1>
+        <div style="text-align: center; margin-bottom: 20px;">
+            <a href="login.html" class="admin-link">Staff Login</a>
+        </div>
+
+        <div class="booking-card">
+            <form id="bookingForm">
+                <input type="text" id="userName" placeholder="Your Name" required>
+                <input type="email" id="userEmail" placeholder="Your Email" required>
+                <select id="serviceType" required>
+                    <option value="">Select Service</option>
+                    <option value="Haircut">Haircut & Styling</option>
+                    <option value="Facial">Luxury Facial</option>
+                    <option value="Manicure">Manicure & Pedicure</option>
+                </select>
+                <input type="date" id="bookingDate" required>
+                <select id="bookingTime" required>
+                    <option value="">Select Time Slot</option>
+                    <option value="10:00 AM">10:00 AM</option>
+                    <option value="12:00 PM">12:00 PM</option>
+                    <option value="02:00 PM">02:00 PM</option>
+                    <option value="04:00 PM">04:00 PM</option>
+                </select>
+                <button type="submit">Confirm Appointment</button>
+            </form>
+        </div>
+        <div id="statusMessage"></div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
